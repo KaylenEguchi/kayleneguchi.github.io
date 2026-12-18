@@ -170,3 +170,7 @@ dialog :focus-visible{outline-color:var(--paper)}
 .tile[href="#project/robot"] .cover img{object-position:50% 17%}
 .study .zoom:has(img[src="photos/raspberry-pi-robot.webp"]){width:min(100%,39.375vh);margin-inline:auto}
 #caption:empty,.project-caption:empty{display:none}
+
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,0.8fr);gap:clamp(24px,6vw,80px);align-items:start}
+.about-portrait{width:100%;max-width:520px;height:auto;justify-self:end;border-radius:8px}
+@media(max-width:750px){.about{grid-template-columns:1fr;gap:32px}.about-portrait{justify-self:start}}

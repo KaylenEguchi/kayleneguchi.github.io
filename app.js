@@ -65,7 +65,7 @@ ${p.sample?`<small>Illustration of an STM32 board. The project PCB is not pictur
 <div><dl>${Object.entries(p.specs).map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>${p.notes.map(([key,value])=>`<h3>${key}</h3><p>${value}</p>`).join('')}</div></div>
 <div class="next">Next ${p.category==='Model Kit Builds'?'build':'project'} <a href="#project/${next.id}">${next.title}</a></div></article>`
 }
-const about=`<section class="wrap page about"><div><h1>About me</h1><p class="lead">I’m Kaylen Eguchi, a mechatronics engineering student based in Surrey, BC.</p><p>In my free time, I like to cook and go to the gym. I also play CS2 on a team. When I have time, I like to build and paint models.</p><a class="button dark" href="#resume">View résumé</a></div></section>`;
+const about=`<section class="wrap page about"><div><h1>About me</h1><p class="lead">I’m Kaylen Eguchi, a mechatronics engineering student based in Surrey, BC.</p><p>In my free time, I like to cook and go to the gym. I also play CS2 on a team. When I have time, I like to build and paint models.</p><a class="button dark" href="#resume">View résumé</a></div><img class="about-portrait" src="photos/about-portrait.webp" alt="Portrait of Kaylen Eguchi" width="1536" height="1478"></section>`;
 function resume(){
 return `<article class="wrap page cv">
 <div class="line"><h1>Kaylen Eguchi</h1><div class="cv-actions"><button class="button" onclick="window.print()">Print</button><a class="button dark" href="KaylenEguchiResumeElec.pdf" download>Download PDF</a></div></div>
