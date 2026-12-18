@@ -69,7 +69,7 @@ const about=`<section class="wrap page about"><div><h1>About me</h1><p class="le
 function resume(){
 return `<article class="wrap page cv">
 <div class="line"><h1>Kaylen Eguchi</h1><div class="cv-actions"><button class="button" onclick="window.print()">Print</button><a class="button dark" href="KaylenEguchiResumeElec.pdf" download>Download PDF</a></div></div>
-<address><a href="mailto:kwa146@sfu.ca">kwa146@sfu.ca</a><span>Surrey, British Columbia</span><a href="https://www.linkedin.com/in/kaylen-eguchi" target="_blank" rel="noopener noreferrer">LinkedIn</a></address>
+<address><a href="mailto:kwa146@sfu.ca">kwa146@sfu.ca</a><span>Surrey, British Columbia</span><a href="https://www.linkedin.com/in/kaylen-eguchi-3a1a9931b/" target="_blank" rel="noopener noreferrer">LinkedIn</a></address>
 <section><h2>Technical Skills</h2>
 <dl class="skills">
 <div><dt>Software</dt><dd>SolidWorks, 3D modelling and printing, FEA, MATLAB, RStudio, C, Python (OpenCV)</dd></div>
