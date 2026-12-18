@@ -10,9 +10,7 @@ const projects=[
  images:[
   ["photos/jack/assembly.jpeg","Our team’s assembled hydraulic floor jack in SolidWorks"],
   ["photos/jack/exploded.jpeg","Exploded view of the chassis, lifting arm and hydraulic cylinder"],
-  ["photos/jack/cutout.png","My socket sketch with an enlarged view of the cutout", "I drew this enlarged view to show the radius and dimensions of the socket cutout."],
-  ["photos/jack/holes.png","My dimensioned sketch of the socket hole and slot"],
-  ["photos/jack/profile.jpeg","My hand sketch of the socket profile and bend radii"],
+  ["photos/jack/sketches.png","My dimensioned sketches: the socket cutout with a close-up, the socket hole and slot, the socket profile and bend radii, and a bolt with a domed head","Clockwise from top left: the socket cutout with an enlarged view, the hole and slot, the bolt with its domed head and six-notch end view, and the socket profile with bend radii."],
   ["photos/jack/retainer.jpeg","The team’s redesigned pivot support, circled in red", "We added the circled retainer to spread the load around the main pivot, where the first simulation showed high stress."]
  ],
  intro:"Our five-person team designed a hydraulic floor jack for a 3,000 lbf load. We used SolidWorks to see where the frame would bend and how to reinforce it.",
