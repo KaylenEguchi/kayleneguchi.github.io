@@ -51,8 +51,8 @@ const builds = [
 ];
 projects.push(...builds.map(build=>({...build,category:'Model Kit Builds',type:build.images.length===1?'1 photo':build.images.length+' photos'})));
 
-projects.push({id:"midi", title:"STM32 MIDI Platform", category:"Engineering", type:"Embedded systems", sample:true,
- images:[["midi.svg","Illustrative close-up of a microcontroller board"]],
+projects.push({id:"midi", title:"STM32 MIDI Platform", category:"Engineering", type:"Embedded systems", sample:false,
+ images:[["photos/midi-pinout.svg","STM32 pin assignments for the SD card, LCD, audio channels and skip button","Detail from our KiCad schematic, in progress."]],
  intro:"A four-channel MIDI project built around an STM32 microcontroller. My part in the project was helping with the PCB layout in KiCad and analyzing the circuit.",
  notes:[["Circuit analysis","I worked from a teammate’s circuit design, tracing the connections between components to understand how each part fit into the board."],["PCB layout","Working on the layout in KiCad gave me a way to connect the schematic to the physical board, from component positions to the paths between pins."]],
  specs:{"Platform":"STM32","Channels":"4","Tools":"KiCad","My role":"Circuit analysis and PCB assistance"}});
