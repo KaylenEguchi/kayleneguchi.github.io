@@ -21,6 +21,14 @@ const projects=[
  intro:"Our team built a Raspberry Pi robot that followed a marked path and used a three-joint arm to pick up and move objects.",
  notes:[["My role","I helped assemble the robot, test its functions and troubleshoot problems during trial runs."],["Navigation and recognition","The robot used line tracking to follow the route, LiDAR to measure distance and a machine learning model to recognize faces. The team’s Python software controlled the motors through the Raspberry Pi’s GPIO pins."]],
  specs:{"Course":"MSE 112","Term":"Spring 2025","Platform":"Raspberry Pi","My role":"Assembly, testing and troubleshooting"}},
+ {id:"hydro", title:"Run-of-River Hydroelectric System", category:"Engineering", type:"Fluid mechanics", sample:false,
+ images:[
+  ["photos/hydro-pid.svg","Piping and instrumentation diagram showing parallel branches for two Francis turbines","The valves direct water to the smaller turbine at low flows or the larger turbine at high flows."],
+  ["photos/hydro-output.svg","Modelled monthly electrical output under normal and drought conditions","In August, projected output fell from 100 kW under normal conditions to about 50 kW in the drought scenario."]
+ ],
+ intro:"Our team designed a run-of-river system to reduce diesel use at a remote facility with a constant 100 kW demand. The challenge was choosing turbines that could use the spring runoff and still generate power in winter.",
+ notes:[["My contribution","I compared piping and valve options based on head loss, pressure ratings and cost. I also prepared the piping and instrumentation diagram (P&ID) and bill of materials."],["Why two turbines?","The smaller Francis turbine could run at winter flows but topped out near 50 kW. The larger one could meet the full demand in spring but needed more water to operate. We put them on parallel branches so we could switch between them as flow changed."],["Seasonal output","Under normal conditions, we estimated 100 kW from April through August and about 33 kW in January. Diesel generation would cover the shortfall."]],
+ specs:{"Course":"SEE 225","Term":"Spring 2026","Design head":"210 m","Facility demand":"100 kW"}},
  {id:"spine", title:"Adjustable Wheelchair Support", category:"Engineering", type:"Biomechanics", sample:false,
  images:[
   ["photos/wheelchair-support.svg","Side view of the wheelchair with a lumbar cushion that expands forward and a seat cushion that expands upward"],
